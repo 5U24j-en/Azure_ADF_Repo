@@ -1,0 +1,15 @@
+{
+	"name": "RG-adf-uber-dev",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "cecc9ae9-ea1a-491b-a77a-fe0fbd149a3c",
+		"tenantId": "af8ad7b0-12e8-433a-b3eb-67c68d0bc9ee"
+	}
+}
